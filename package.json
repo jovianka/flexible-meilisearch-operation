@@ -1,5 +1,5 @@
 {
-	"name": "flexible-meilisearch-operation",
+	"name": "directus-extension-flexible-meilisearch-operation",
 	"description": "Directus operation extension for meilisearch integration",
 	"icon": "extension",
 	"version": "1.0.0",
